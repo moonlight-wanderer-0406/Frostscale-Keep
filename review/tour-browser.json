@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "outcome": "full route completes at the authored east viewing position",
+  "browser": "143.0.7499.0",
+  "viewport": [
+    640,
+    400
+  ],
+  "errors": [],
+  "remote": []
+}

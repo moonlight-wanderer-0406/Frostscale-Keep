@@ -1,0 +1,37 @@
+{
+  "blender": "4.3.2",
+  "source": {
+    "objects": 18,
+    "raw_mesh_triangles": 184188,
+    "materials": 29,
+    "loose_images": [],
+    "linked_libraries": [],
+    "packed_images": 9,
+    "collections": [
+      "01 / Glacial gorge",
+      "02 / Medieval keep and bridge",
+      "03 / Inlaid architectural ornament",
+      "04 / Review camera presets"
+    ]
+  },
+  "reexport": {
+    "objects": 18,
+    "raw_mesh_triangles": 184188,
+    "materials": 29,
+    "loose_images": [],
+    "linked_libraries": [],
+    "packed_images": 9,
+    "collections": []
+  },
+  "delivered": {
+    "objects": 18,
+    "raw_mesh_triangles": 184188,
+    "materials": 29,
+    "loose_images": [],
+    "linked_libraries": [],
+    "packed_images": 9,
+    "collections": []
+  },
+  "same_imported_triangles": true,
+  "attention": []
+}

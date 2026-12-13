@@ -1,0 +1,22 @@
+# Dependencies & caches
+node_modules/
+cache/
+__pycache__/
+*.pyc
+
+# Blender backups
+*.blend1
+*.blend2
+
+# Build output (built by GitHub Actions / `npm run build`)
+dist/
+
+# Other versions not part of this repository
+伏龙晶堡-*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

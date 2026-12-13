@@ -1,0 +1,309 @@
+{
+  "source": "dist/index.html (file://)",
+  "sha": "9fce127998bbaca0cc29bc62546a202aa3a05a44b6af40dbf43a8d04dbef7620",
+  "network": [],
+  "other_files": [],
+  "errors": [],
+  "failures": [],
+  "views": {
+    "view-0": {
+      "position": [
+        18.35,
+        16.749999999999993,
+        46.849999999999994
+      ],
+      "target": [
+        -0.8,
+        13.25,
+        0.5
+      ],
+      "mode": "orbit",
+      "preset": 0,
+      "quality": "high",
+      "frames": 3,
+      "time": 2.25,
+      "paused": true,
+      "triangles": 184200,
+      "calls": 98,
+      "tideMeshes": 1,
+      "clips": 0,
+      "label": "01峡湾全景",
+      "reachable": true,
+      "fov": 41,
+      "resolution": [
+        960,
+        540
+      ],
+      "central_stdev": 42.459,
+      "image_sha": "70ebfcd4d7b8985ec7fb7e7ed323648e397a2e9bf573194adcc0fadd9a3feefa"
+    },
+    "view-1": {
+      "position": [
+        0,
+        9.780000000000001,
+        21.5
+      ],
+      "target": [
+        0,
+        13.84,
+        11.35
+      ],
+      "mode": "orbit",
+      "preset": 1,
+      "quality": "high",
+      "frames": 3,
+      "time": 2.25,
+      "paused": true,
+      "triangles": 184200,
+      "calls": 98,
+      "tideMeshes": 1,
+      "clips": 0,
+      "label": "02龙纹门楼",
+      "reachable": true,
+      "fov": 53,
+      "resolution": [
+        960,
+        540
+      ],
+      "central_stdev": 39.182,
+      "image_sha": "62d7f6a3183e54168f63f717a404d4e0b2f719af9da477ce71f4e383cd57763f"
+    },
+    "view-2": {
+      "position": [
+        10.3,
+        22.499999999999996,
+        33.8
+      ],
+      "target": [
+        0,
+        17,
+        8.750000000000002
+      ],
+      "mode": "orbit",
+      "preset": 2,
+      "quality": "high",
+      "frames": 3,
+      "time": 2.25,
+      "paused": true,
+      "triangles": 184200,
+      "calls": 98,
+      "tideMeshes": 1,
+      "clips": 0,
+      "label": "03银翼门塔",
+      "reachable": true,
+      "fov": 39,
+      "resolution": [
+        960,
+        540
+      ],
+      "central_stdev": 49.03,
+      "image_sha": "352135bd8ba8eb93bc13e3f0253fb560f54ffd4d7258f1cb2069c3fa42556eac"
+    },
+    "view-3": {
+      "position": [
+        25.49999999999999,
+        38.5,
+        -33
+      ],
+      "target": [
+        -0.6000000000000001,
+        11.85,
+        -0.8
+      ],
+      "mode": "orbit",
+      "preset": 3,
+      "quality": "high",
+      "frames": 3,
+      "time": 2.25,
+      "paused": true,
+      "triangles": 184200,
+      "calls": 98,
+      "tideMeshes": 1,
+      "clips": 0,
+      "label": "04北岭俯瞰",
+      "reachable": true,
+      "fov": 45,
+      "resolution": [
+        960,
+        540
+      ],
+      "central_stdev": 42.188,
+      "image_sha": "d3001c8a3375ff6203dd4dfbad3d1dcb4ecfdccbcb17db4e458111b38f8f7c10"
+    },
+    "view-4": {
+      "position": [
+        14.150000000000002,
+        15.100000000000001,
+        -7.45
+      ],
+      "target": [
+        4.55,
+        8.7,
+        -5.05
+      ],
+      "mode": "orbit",
+      "preset": 4,
+      "quality": "high",
+      "frames": 3,
+      "time": 2.25,
+      "paused": true,
+      "triangles": 183336,
+      "calls": 90,
+      "tideMeshes": 1,
+      "clips": 0,
+      "label": "05东墙回望",
+      "reachable": true,
+      "fov": 56,
+      "resolution": [
+        960,
+        540
+      ],
+      "central_stdev": 35.798,
+      "image_sha": "94db612eded9f12d3260b8015691888f020d83ebe091b102be6c2622e9ac5412"
+    }
+  },
+  "checks": {
+    "T": {
+      "state": "running",
+      "t": 0,
+      "pos": [
+        0.08,
+        9.73,
+        27.2
+      ],
+      "target": [
+        0,
+        14,
+        9.7
+      ],
+      "enabled": false,
+      "focus": "BODY",
+      "pressed": "true"
+    },
+    "R": {
+      "state": "cancelled",
+      "t": 0,
+      "pos": [
+        18.35,
+        16.749999999999993,
+        46.849999999999994
+      ],
+      "target": [
+        -0.8,
+        13.25,
+        0.5
+      ],
+      "enabled": true,
+      "focus": "BODY",
+      "pressed": "false"
+    },
+    "flight_W": {
+      "mode": "flight",
+      "moved": 0.24749999999999928
+    },
+    "digit5_reset": 0.0,
+    "guide_click": {
+      "state": "running",
+      "t": 0.00043333333333627405,
+      "pos": [
+        0.07999824591966438,
+        9.729999999995636,
+        27.19971935048914
+      ],
+      "target": [
+        -6.109630099376996e-11,
+        13.999995616407302,
+        9.699985387078804
+      ],
+      "enabled": false,
+      "focus": "BODY",
+      "pressed": "true"
+    },
+    "guide_moving": {
+      "state": "running",
+      "t": 0.07959583333333618,
+      "pos": [
+        0.05820504161309895,
+        9.729621792706995,
+        24.002513444538376
+      ],
+      "target": [
+        -0.00529490210208307,
+        14.084881991505435,
+        9.900995058200161
+      ],
+      "enabled": false,
+      "focus": "BODY",
+      "pressed": "true"
+    },
+    "guide_completed": {
+      "state": "completed",
+      "t": 1,
+      "pos": [
+        11.8,
+        9.82,
+        -6.8
+      ],
+      "target": [
+        2.5,
+        9.4,
+        -5.9
+      ],
+      "enabled": true,
+      "focus": "BODY",
+      "pressed": "false",
+      "measured_wall_s": 24.786
+    },
+    "final_reset": 0.0,
+    "lost": false
+  },
+  "ok": true,
+  "offline": true,
+  "tt_ready_s": 2.1094,
+  "browser": "143.0.7499.0",
+  "gl": [
+    "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    960,
+    540
+  ],
+  "viewport": {
+    "width": 960,
+    "height": 540
+  },
+  "obsolete_runtime_nodes": {},
+  "reference_camera_check": [
+    {
+      "name": "01 Fjord / overview",
+      "position_delta": 1.572839969733389e-06,
+      "fov_delta": 2.5640787271186127e-09,
+      "direction_delta": 8.281783231463816e-08
+    },
+    {
+      "name": "02 Gate / crest",
+      "position_delta": 2.670288097306184e-07,
+      "fov_delta": 3.078600080641536e-06,
+      "direction_delta": 1.7299815550614634e-07
+    },
+    {
+      "name": "03 Wing vaults / roofs",
+      "position_delta": 7.864199848666945e-07,
+      "fov_delta": 2.3298207096900114e-06,
+      "direction_delta": 2.104287284389246e-07
+    },
+    {
+      "name": "04 Ridge / reverse",
+      "position_delta": 1.0658141036401503e-14,
+      "fov_delta": 1.2522390804292627e-06,
+      "direction_delta": 7.020834561295061e-08
+    },
+    {
+      "name": "05 East wall / court",
+      "position_delta": 5.72204590376657e-07,
+      "fov_delta": 4.1997710553687284e-07,
+      "direction_delta": 8.118838667970092e-08
+    }
+  ],
+  "latest_sha": "9fce127998bbaca0cc29bc62546a202aa3a05a44b6af40dbf43a8d04dbef7620",
+  "wall_s": 41.858
+}

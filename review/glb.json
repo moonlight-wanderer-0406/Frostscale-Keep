@@ -1,0 +1,41 @@
+{
+  "counts": {
+    "nodes": 18,
+    "meshes": 18,
+    "materials": 29,
+    "scenes": 1,
+    "images": 9,
+    "animations": 0,
+    "skins": 0,
+    "textures": 10
+  },
+  "nodes": [
+    "FjordBedrock",
+    "RimeSpruces",
+    "SouthApproach",
+    "DriftIce",
+    "SilverspineRange",
+    "GlacierWater",
+    "SplitLedges",
+    "FS_Courtyard",
+    "FS_East_Overlook",
+    "FS_East_Wing_Vault",
+    "FS_Gate_Dragon_Mascaron",
+    "FS_Chapel_and_Clerestory",
+    "FS_Highhall",
+    "FS_Curtain_and_Watches",
+    "FS_Pilgrim_Bridge",
+    "FS_Silver_Gate",
+    "FS_West_Wing_Vault",
+    "Court | twin wings inlaid in paving"
+  ],
+  "flagged": {},
+  "external_refs": [],
+  "sha256": "e090746fa1dad21718ee7e585f52342c9516a21c2360142ed07a90dd222a2899",
+  "bytes": 17316136,
+  "old_meshes_tested": 10,
+  "exact_matches": [],
+  "embedding_count": 1,
+  "embedded_exact": true,
+  "ok": true
+}

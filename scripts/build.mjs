@@ -1,0 +1,12 @@
+import {build} from 'esbuild';
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {fileURLToPath} from 'node:url';
+const root=fileURLToPath(new URL('../',import.meta.url));
+process.chdir(root);
+const model=await readFile('art/frostscale.glb');
+if(model.toString('ascii',0,4)!=='glTF') throw Error('Expected valid GLB');
+const output=await build({entryPoints:['src/main.js'],bundle:true,format:'iife',target:'es2021',write:false,minify:true,plugins:[{name:'embed-scene',setup(b){b.onResolve({filter:/^\.\/model\.js$/},()=>({path:'embedded-model',namespace:'frostscale'}));b.onLoad({filter:/.*/,namespace:'frostscale'},()=>({contents:'export default '+JSON.stringify('data:model/gltf-binary;base64,'+model.toString('base64')),loader:'js'}));}}]});
+const js=output.outputFiles[0].text.replace(/<\/script/gi,'<\\/script');
+await mkdir('dist',{recursive:true});
+await writeFile('dist/index.html','<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>霜鳞堡 | Frostscale Keep</title></head><body style="margin:0;background:#171e31;color:#eee"><script>'+js+'</script></body></html>');
+console.log('dist/index.html:',(await readFile('dist/index.html')).length,'bytes');

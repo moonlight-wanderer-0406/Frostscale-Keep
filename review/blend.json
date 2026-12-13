@@ -1,0 +1,132 @@
+{
+  "counts": {
+    "collections": 4,
+    "objects": 25,
+    "meshes": 18,
+    "materials": 29,
+    "images": 9,
+    "actions": 0,
+    "armatures": 0,
+    "shape_keys": 1,
+    "texts": 0,
+    "scenes": 1,
+    "node_groups": 0,
+    "cameras": 5,
+    "curves": 0,
+    "master_collections": 1
+  },
+  "collections": [
+    "01 / Glacial gorge",
+    "02 / Medieval keep and bridge",
+    "03 / Inlaid architectural ornament",
+    "04 / Review camera presets"
+  ],
+  "objects": [
+    "01 Fjord / overview",
+    "02 Gate / crest",
+    "03 Wing vaults / roofs",
+    "04 Ridge / reverse",
+    "05 East wall / court",
+    "Court | twin wings inlaid in paving",
+    "DriftIce",
+    "Fill",
+    "FjordBedrock",
+    "FS_Chapel_and_Clerestory",
+    "FS_Courtyard",
+    "FS_Curtain_and_Watches",
+    "FS_East_Overlook",
+    "FS_East_Wing_Vault",
+    "FS_Gate_Dragon_Mascaron",
+    "FS_Highhall",
+    "FS_Pilgrim_Bridge",
+    "FS_Silver_Gate",
+    "FS_West_Wing_Vault",
+    "GlacierWater",
+    "Moon side light",
+    "RimeSpruces",
+    "SilverspineRange",
+    "SouthApproach",
+    "SplitLedges"
+  ],
+  "flagged": {},
+  "external_libraries": [],
+  "hidden_objects": [],
+  "orphan_meshes": [],
+  "cameras": [
+    {
+      "name": "01 Fjord / overview",
+      "position": [
+        18.350000381469727,
+        16.75,
+        46.849998474121094
+      ],
+      "direction": [
+        -0.3809261918067932,
+        -0.06962090730667114,
+        -0.921980619430542
+      ],
+      "fov": 41.00000000256408
+    },
+    {
+      "name": "02 Gate / crest",
+      "position": [
+        0.0,
+        9.779999732971191,
+        21.5
+      ],
+      "direction": [
+        0.0,
+        0.37139084935188293,
+        -0.9284766912460327
+      ],
+      "fov": 52.99999692139992
+    },
+    {
+      "name": "03 Wing vaults / roofs",
+      "position": [
+        10.300000190734863,
+        22.5,
+        33.79999923706055
+      ],
+      "direction": [
+        -0.3726794719696045,
+        -0.19900336861610413,
+        -0.9063706398010254
+      ],
+      "fov": 38.99999767017929
+    },
+    {
+      "name": "04 Ridge / reverse",
+      "position": [
+        25.5,
+        38.5,
+        -33.0
+      ],
+      "direction": [
+        -0.5296534895896912,
+        -0.5408147573471069,
+        0.6534421443939209
+      ],
+      "fov": 45.00000125223908
+    },
+    {
+      "name": "05 East wall / court",
+      "position": [
+        14.149999618530273,
+        15.100000381469727,
+        -7.449999809265137
+      ],
+      "direction": [
+        -0.8146130442619324,
+        -0.5430753231048584,
+        0.20365330576896667
+      ],
+      "fov": 56.000000419977106
+    }
+  ],
+  "old_meshes_tested": 10,
+  "exact_matches": [],
+  "ok": true,
+  "sha256": "3619de9f32ea87b723ab592df5002d9f2799b0fc8035094db9a0eca5c031da95",
+  "bytes": 18620420
+}

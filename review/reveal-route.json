@@ -1,0 +1,10 @@
+{
+  "sweeps": 2592,
+  "collisions": [],
+  "no_floor_within_4m": 0,
+  "floor_clearance_m": [
+    1.729,
+    1.819
+  ],
+  "source_bytes": 18620420
+}

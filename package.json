@@ -1,0 +1,19 @@
+{
+  "name": "frostscale-keep",
+  "version": "3.0.0",
+  "description": "霜鳞堡 Frostscale Keep — an offline, single-file WebGL 2 tour of a silver-dragon themed medieval castle built in Blender and three.js.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["three.js", "webgl", "blender", "castle", "3d-scene"],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.187.0"
+  }
+}
